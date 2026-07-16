@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lista de Tarefas</title>
+    <link rel="stylesheet" href="assets/style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="card">
+        <h1>Lista de Tarefas</h1>
+        <form id="taskForm">
+          <input
+            id="taskInput"
+            type="text"
+            placeholder="Digite uma tarefa"
+            autocomplete="off"
+          />
+          <button type="submit">Adicionar</button>
+        </form>
+      </section>
+
+      <section class="card">
+        <ul id="taskList" class="task-list"></ul>
+        <p id="emptyState" class="empty-state">Nenhuma tarefa adicionada.</p>
+      </section>
+    </main>
+
+    <script src="assets/script.js"></script>
+  </body>
+</html>
